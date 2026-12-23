@@ -64,24 +64,109 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fortune 1000 company Kyndryl Holdings. Public API documentation has not yet been catalogued in the API Evangelist network.
+Kyndryl Holdings is a Fortune 1000 global IT infrastructure services provider, delivering end‑to‑end solutions that enable enterprises to modernize, migrate, and manage their technology environments. The company offers consulting, managed services, cloud, security, and digital transformation expertise across a broad range of industries. Public API documentation has not yet been catalogued in the API Evangelist network.
+
+**Areas:** IT services · Cloud · Consulting · Managed services · Enterprise
 
 ## Kyndryl Holdings on APIs.io
 
 Everything profiled for Kyndryl Holdings is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kyndryl-holdings/](https://apis.io/providers/kyndryl-holdings/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Kyndryl Holdings API](https://apis.io/apis/kyndryl-holdings/kyndryl-holdings-api/) — Kyndryl Holdings API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-23); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Kyndryl Holdings Webhooks](https://apis.io/asyncapis/kyndryl-holdings/kyndryl-holdings-webhooks/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetApiAuditV4RecordsResponse](https://apis.io/schemas/kyndryl-holdings/kyndryl-holdings-get-api-audit-v4-records-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kyndryl Holdings Context](https://apis.io/jsonld/kyndryl-holdings/kyndryl-holdings-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kyndryl Holdings API Rules](https://apis.io/rules/kyndryl-holdings/kyndryl-holdings-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kyndryl Holdings Domain Security](https://apis.io/security/kyndryl-holdings/kyndryl-holdings-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
+- [Website](https://www.kyndryl.com/us/en)
+- [Documentation](https://docs.kyndryl.com/)
+- [Getting started](https://docs.kyndryl.com/user-onboarding)
 - [Blog](https://www.kyndryl.com/us/en/about-us/news)
 - [GitHub](https://github.com/kyndryl-open-source)
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 25.0 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 2.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kyndryl-holdings/](https://apis.io/providers/kyndryl-holdings/).
 
 ## How this profile is made
 
